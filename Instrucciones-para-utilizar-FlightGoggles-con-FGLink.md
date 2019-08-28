@@ -2,7 +2,11 @@ Para utilizar ROS en Python es necesario utilizar Python 2, para cambiar la vers
 
 `alias python='/usr/bin/python2.7'`
 
-Para correr MAVROS, que ya esta instalado en la computadora Exxact se debe activar el entorno jupyterhub y correr el siguiente comando
+Para correr MAVROS, que ya esta instalado en la computadora Exxact se debe activar el entorno jupyterhub 
+
+`source activate jupyterhub` o `conda activate jupyterhub`
+
+y correr el siguiente comando con 
 
 `roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"`
 
