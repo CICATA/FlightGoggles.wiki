@@ -12,6 +12,11 @@ y activar el motor de MAVROS con
 `roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"`
 
 
+Para inicial el simulador FlightGoggles, utilizamos el siguiente comando desde nuestro espacio de trabajo de catkin
+
+`roslaunch flightgoggles core.launch use_external_renderer:=1`
+
+
 
 
 
