@@ -24,6 +24,7 @@ con el siguiente comando
 
 
 Para compilar los paquetes escritos en c++:
+
 `cd /data/ROS/catkin_ws/`
 
 `catkin clean`
