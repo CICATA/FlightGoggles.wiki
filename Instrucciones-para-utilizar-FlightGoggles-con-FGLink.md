@@ -1,4 +1,4 @@
-Para utilizar ROS en Python es necesario utilizar Python 2, para cambiar la version de python sin afectar a otros usuarios se puede agregar la siguiente linea al final del archivo ~/.bashrc del usuario
+Para utilizar ROS en Python es necesario utilizar Python 2, para cambiar la version de python sin afectar a otros usuarios se puede agregar la siguiente linea al final del archivo ~/.bashrc de cada usuario
 https://answers.ros.org/question/87866/how-to-edit-the-bashrc-file/
 
 `alias python='/usr/bin/python2.7'`
