@@ -16,6 +16,11 @@ Para inicial el simulador FlightGoggles, utilizamos el siguiente comando desde n
 
 `roslaunch flightgoggles core.launch use_external_renderer:=1`
 
+Para reiniciar el estado del drone simulado en caso de choque, publicamos un mensaje vacio en el topic takeoff
+con el siguiente comando
+
+
+`rostopic pub /uav/input/takeoff std_msgs/Empty`
 
 
 
