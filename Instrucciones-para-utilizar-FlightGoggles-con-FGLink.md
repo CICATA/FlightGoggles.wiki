@@ -1,7 +1,15 @@
-Para utilizar ROS en Python es necesario utilizar Python 2, para cambiar la versiond e python sin afectar a otros usuarios se puede agregar la siguiente linea al final del archivo ~/.bashrc del usuario
+Para utilizar ROS en Python es necesario utilizar Python 2, para cambiar la version de python sin afectar a otros usuarios se puede agregar la siguiente linea al final del archivo ~/.bashrc del usuario
 
 `alias python='/usr/bin/python2.7'`
 
 Para correr MAVROS, que ya esta instalado en la computadora Exxact se debe activar el entorno jupyterhub y correr el siguiente comando
 
 `roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"`
+
+
+
+
+
+
+
+(mi teclado no tiene tilde)
