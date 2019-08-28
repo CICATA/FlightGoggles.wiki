@@ -23,7 +23,11 @@ con el siguiente comando
 `rostopic pub /uav/input/takeoff std_msgs/Empty`
 
 
-
+Para compilar los paquetes escritos en c++:
+`cd ~/catkin_ws/
+catkin clean
+catkin build
+source devel/setup.bash`
 
 
 
