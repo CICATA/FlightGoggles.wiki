@@ -24,10 +24,10 @@ con el siguiente comando
 
 
 Para compilar los paquetes escritos en c++:
-`cd ~/catkin_ws/
-catkin clean
-catkin build
-source devel/setup.bash`
+`cd /data/ROS/catkin_ws/`
+`catkin clean`
+`catkin build`
+`source devel/setup.bash`
 
 
 
