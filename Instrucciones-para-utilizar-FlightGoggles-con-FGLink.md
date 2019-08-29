@@ -34,5 +34,20 @@ Para compilar los paquetes escritos en c++:
 `source devel/setup.bash`
 
 
+Para correr FlightGoggles desde la cuenta de cada quien
+`echo "source /data/ROS/catkin_ws/devel/setup.bash" >> ~/.bashrc`
+
+`echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc`
+
+`echo "alias python='/usr/bin/python2.7'" >> ~/.bashrc`
+
+`source ~/.bashrc`
+
+`source activate jupyterhub`
+
+`source /data/ROS/catkin_ws/devel/setup.bash`
+
+`roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"`
+
 
 (mi teclado no tiene tilde)
