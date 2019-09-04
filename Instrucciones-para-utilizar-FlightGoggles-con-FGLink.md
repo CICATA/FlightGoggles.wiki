@@ -11,6 +11,9 @@ y activar el motor de MAVROS con
 
 `roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"`
 
+Para crear un paquete de ros se utiliza el siguiente comando
+
+`catkin_create_pkg simulator flightgoggles keyboard mav_msgs mavlink mavros roscpp rospy sensor_msgs std_msgs tf universal_teleop`
 
 Para inicial el simulador FlightGoggles, utilizamos el siguiente comando desde nuestro espacio de trabajo de catkin
 
@@ -48,6 +51,7 @@ Para correr FlightGoggles desde la cuenta de cada quien
 `source /data/ROS/catkin_ws/devel/setup.bash`
 
 `roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"`
+
 
 
 (mi teclado no tiene tilde)
